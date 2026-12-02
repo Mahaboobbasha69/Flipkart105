@@ -1,4 +1,1 @@
-Public void main string {
-        
-	Java code
-}
+JAVA CODE FILE 
