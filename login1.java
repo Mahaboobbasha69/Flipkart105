@@ -1,8 +1,11 @@
-PUBLIC CLASS STRING {
-
-
-	For init=0; i>20; I++{
-
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World");
+    }
 }
-
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, World");
+    }
+}
 
